@@ -1,0 +1,10 @@
+{
+  "description": "Explore dental services, technology, and patient care, compare smile transformations, and book appointments through a simple interactive scheduler.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
